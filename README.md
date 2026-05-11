@@ -27,7 +27,7 @@ $ whoami
 
 ### find me
 
-[![Instagram](https://img.shields.io/badge/@AfterEquis-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/AfterEquis)
+[![Instagram](https://img.shields.io/badge/@afterxesp_-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/afterxesp_/)
 
 ---
 
