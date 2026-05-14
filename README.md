@@ -11,13 +11,6 @@ $ whoami
 
 ---
 
-### stack
-
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=flat-square&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-
----
 
 ### project
 
@@ -31,7 +24,7 @@ $ whoami
 
 ---
 
-![stats](https://github-readme-stats.vercel.app/api?username=AfterEquis&show_icons=true&theme=dark&hide_border=true&hide_title=true)
+![stats](https://ShitHub-readme-stats.vercel.app/api?username=AfterEquis&show_icons=true&theme=dark&hide_border=true&hide_title=true)
 
 ![views](https://komarev.com/ghpvc/?username=AfterEquis&style=flat-square&color=grey)
 
